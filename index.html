@@ -1,23 +1,81 @@
-        <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="pt-br">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Portfolio Carlos</title>
-            <link rel="stylesheet"href="estilo.css"> 
-        <style>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!--GOOGLE FONTES-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <!--FIM GOOGLE FONTES-->
+    <!--BOOTSTRAP ICONS-->
 
-        </style>   
-    </head>
-        <body>
-            <div>
-                <h1 >Eu sou<br> Carlos Luiz Lopes!</h1>
-                <p><strong>Tenho 17 anos de idade, estudo no colégio Mondrone curso o ensino médio,<br>trabalho na Friella (semear tech), gosto do que eu faço, mas pretendo ser policial <br>militar, moro no centro de Medianeira na galeria melissa se quiserem me procurar<br> acesse meus contatos.</p></strong>
-                <div class="container">
-                    <a href="https://www.instagram.com.br"><img src="instagram.png"> @Carlosluizlopes1</a>
-                    <a href="https://www.tiktok.com/"><img src="tiktok.png">@drv_360</a>
-                </div>
+    <!--FIM BOOTSTRAP ICONS-->
+    <link rel="stylesheet" href="style.css">
+    <title>Portfolio do Carlos</title>
+</head>
+<body>
+
+    <header> 
+        <div class="interface">
+            <div class="logo">
+                <a href="#">
+                    <img src="images/logo.png"alt="Logo Pro gamer" width="200">
+                </a>
+            </div><!--logo-->
+
+            <div class="menu desktop">
+                <ul>
+                    <li class="link-cabecalho"><a href="./inicio.html">Início</a></li>
+                    <li class="link-cabecalho"><a href="./Sobre mim.html">Sobre mim</li>
+                    <li class="link-cabecalho"><a href="./Especialidades.html">Especialidades</a></li>
+                    <li class="link-cabecalho"><a href="./Meu curriculo.html">Meu currículo</a></li>
+                </ul>
             </div>
-            <img src="carlosfoto.jpg">
-        </body>
+            <div class="btn-contato">
+                <a href="./contato.html"><button>Contato</button></a>
+            </div><!--btn-contato-->
+        </div><!--interface-->
+    </header>
+        <main>
+            <section class="topo-do-site">
+                <div class="interface">
+                    <div class="flex">
+                        <div class="txt-topo-site">
+                                <h1>Conheça sobre mim e minhas Habilidades em jogos e trabalho <span>.</span></h1>
+                                <p>Meu nome é Carlos Luiz Lopes tenho 17 anos, trabalho na semeartech(Friella), gosto de jogos de espada e jogar
+                                futebol, sou criativo e gosto de ajudar as pessoas e quero ser policial militar, nos meus passatempo eu assisto
+                                e leio, que saber mais continue no site.</p>
+                            <div class="container">
+                                <!--inicio-instagram-->
+                               <a href="https://www.instagram.com/">
+                                    <div class="Instagram">
+                                        <img src="insta.png"alt="" height="70px" width="70px"> 
+                                        <p>@carlosluizlopes1</p>
+                                    </div>
+                                </a>
+                                  <!--fim-instagram-->
+                                <div class="grande">
+                                    <P>OU</P> 
+                                </div>
+                                <!--inico-tiktok-->
+                                <a href="https://www.tiktok.com/">
+                                    <div class="tiktok">
+                                        <img src="tik-tok.png"alt="" height="70px" width="70px"> 
+                                        <p>@carlos_drv360</p>
+                                    </div>
+                                </a>
+                                <!--fim-tiktok-->
+                            </div><!--container-->
+
+                        </div><!--txt-topo-site-->
+
+                        <div class="img-topo-site">
+                            <img class="carlos" src="carlosfoto.jpg" alt="">
+                        </div><!--img-topo-site-->
+                    </div><!--flex-->
+                </div><!--interface-->
+            </section><!--topo-do-site-->
+
+</body>
 </html>

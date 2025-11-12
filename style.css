@@ -62,7 +62,7 @@ header nav ul{
 
 .link-cabecalho{
     display: inline-block;
-    padding: 0 55px;
+    padding: 0 40px;
 }
 
 .btn-contato button :hover{
@@ -127,7 +127,7 @@ section.topo-do-site .flex{
     display:inline-flex;
     background-color:#000000e2;
     width: 270px;
-    padding: 2px; 
+    padding: 2px;  /* Espaçamento interno */
     border-radius: 30px;
     border: 5px solid #22c1fbcb;
  height: 90px ;
@@ -151,7 +151,7 @@ section.topo-do-site .flex{
     display:flex;
     background-color:#080808e2; /*cor fundo*/
     width: 300px;/*largura borda*/
-    padding: 2px; 
+    padding: 2px;  /* Espaçamento interno */
     border-radius: 30px;           /*arendonda a borda*/
     border: 5px solid #22fbf0cb; /*cor da borda*/
     height: 250px ;/*altura*/
@@ -167,7 +167,7 @@ section.topo-do-site .flex{
     display:flex;
     background-color:#000000e2; /*cor fundo*/
     width: 300px;/*largura borda*/
-    padding: 2px; 
+    padding: 2px;  /* Espaçamento interno */
     border-radius: 30px;           /*arendonda a borda*/
     border: 5px solid #22fbf0cb; /*cor da borda*/
     height: 250px ;/*altura*/
@@ -182,7 +182,7 @@ section.topo-do-site .flex{
     display:flex;
     background-color:#000000e2; /*cor fundo*/
     width: 300px;/*largura borda*/
-    padding: 2px; 
+    padding: 2px;  /* Espaçamento interno */
     border-radius: 30px;           /*arendonda a borda*/
     border: 5px solid #22fbf0cb; /*cor da borda*/
     height: 250px ;/*altura*/
@@ -202,4 +202,147 @@ section.topo-do-site .flex{
 
 .h1txt{
     color: #36baf7; /*cordo titulo h1*/
+}
+
+.carlos{
+    border-radius: 50%;
+}
+
+.txtfoto{
+    align-items: center;
+    display:flex;
+    flex-direction:column;
+    justify-content:flex-start;
+    border-radius: 30px;           /*arendonda a borda*/
+    border: 5px solid #22fbf0cb; /*cor da borda*/
+    width: 50%;
+    color:#fff; /*cor do texto*/
+    gap: 40px; /* Espaçamento entre as colunas */
+    font-size:40px ; /*tamanho da fonte*/
+    border: 5px solid rgb(2, 209, 255);
+  padding: 30px;  /* Espaçamento interno */
+}
+
+
+/* Define a animação para mudar a cor */
+
+.fotocar{
+    border-radius: 50px;
+}
+
+.super{
+    display: flex;
+    justify-content: center;
+   
+}
+@keyframes basic{
+    0%{
+        color: #a627fb;
+    }
+    20%{
+        color: #2b00ff;
+    }
+    40%{
+        color: #10afff;
+    }
+    60%{color: #0cf3e0;}
+    70%{color: #07fd61;}
+    80%{color: #befc05;}
+    100%{color: #a627fb;}
+}
+.p-curriculo{
+    animation-name: basic;
+    animation-duration: 6s;
+    animation-iteration-count: infinite;
+}
+
+.fala{
+     align-items:flex-start;
+    display:flex;
+    flex-direction:column;
+    justify-content:flex-start;
+    color:#fff; /*cor do texto*/
+    gap: 40px; /* Espaçamento entre as colunas */
+    font-size:20px ; /*tamanho da fonte*/
+    border: 5px solid rgb(2, 209, 255);
+  padding: 30px;  /* Espaçamento interno */
+    line-height: 1.5; /* Define a altura da linha como 1.5 vezes o tamanho da fonte */
+}
+.fotocurriculo{
+    display: flex;
+    align-items: center;
+    gap: 30px;/* Espaçamento entre as colunas */
+}
+
+strong{ /*usado para dividir do outro*/
+    color: #10ff8c; /*muda cor */
+}
+
+.barra{
+    display: flex;
+    font-size: 40px;
+    color: #10afff;
+    padding: 20px; /* Espaçamento interno */
+    gap: 50px;/* Espaçamento entre as colunas */
+    
+}
+
+.carlao{
+    display: flex;
+    font-size: 22px;
+    gap: 40px;/* Espaçamento entre as colunas */
+    padding: 20px; /* Espaçamento interno */
+    color:#fff
+    
+}
+ /*formulario*/
+.formulario{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 30px;
+    background-color:#54b6e7 ;
+    border-radius:50px; ;
+    border: 5px #f92613e2;
+    color:#fff
+    
+}
+
+label{
+    color: #0c0505;
+
+}
+ /*botao enviar furmulario*/
+.buteco{
+    border-radius: 40px;
+    color: #fdfefe;
+    font-size:20px;
+    background-color: #0c0505;
+    padding: 20px 100px;
+}
+
+/*texto formulario*/
+.mensageiro{
+    border-radius: 10px;
+    color: #171a1a;
+    font-size: medium;
+    background-color: #93f9e1;
+    padding: 20px 100px;
+ 
+}
+/*e-mail*/
+.mail{
+     border-radius: 10px;
+    color: #171a1a;
+    font-size: medium;
+    background-color: #93f9e1;
+    padding: 20px 100px;
+}
+/*nome*/
+.nome{
+     border-radius: 10px;
+    color: #171a1a;
+    font-size: medium;
+    background-color: #93f9e1;
+    padding: 20px 100px;
 }
